@@ -1,1 +1,2 @@
-[Home](#home) | [Getting Started](#getting-started) | [Site](https://raudio-project.github.io/) | [[[Contribute]]](https://github.com/raudio-project/raudio-server/blob/main/CONTRIBUTING.md) | Copyright © 2022 Raudio Project
+[Home](#home) | [Getting Started](#getting-started) | [Site](https://raudio-project.github.io/) | <a href="https://github.com/raudio-project/raudio-server/blob/main/CONTRIBUTING.md" style="color: yellow">Contribute</a>
+ | Copyright © 2022 Raudio Project
