@@ -9,7 +9,7 @@
 * `youtube_dl`
 * `dotenv`
 
-## Demonstration
+## Demo
 1. Run `hls.py [AUDIO FILE]`
 2. Run the server `server.py [OPUS FILE] [IP] [PORT]`
 3. Server capability currently loops one OPUS file.
