@@ -19,4 +19,4 @@
 🚧🚧
 
 ## Architecture
-<h1 align="center"><img src="https://yld.moe/raw/D9W.png" alt="Architecture diagram" width="80%"></h1>
+<h1 align="center"><img src="https://yld.moe/raw/d7h.png" alt="Architecture diagram" width="80%"></h1>
