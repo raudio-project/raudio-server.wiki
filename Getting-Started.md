@@ -1,3 +1,5 @@
+`Note: We are planning to add Raudio to PyPI. Until then, the method found below can be followed to utilize this program.`
+
 ## Dependencies
 * `flask`
 * `ffmpeg-python`
