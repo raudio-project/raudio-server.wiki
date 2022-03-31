@@ -1,4 +1,4 @@
-**<center>[Find this on PyPI](https://pypi.org/project/raudio-server/)</center>**
+# **<center>[Find this on PyPI](https://pypi.org/project/raudio-server/)</center>**
 ***
 
 ## Dependencies
