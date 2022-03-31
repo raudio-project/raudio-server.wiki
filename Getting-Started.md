@@ -1,4 +1,4 @@
-**<center>Note: We are planning to add Raudio to PyPI. Until then, the method found below can be followed to utilize this program.</center>**
+**<center>[Find this on PyPI](https://pypi.org/project/raudio-server/)</center>**
 ***
 
 ## Dependencies
