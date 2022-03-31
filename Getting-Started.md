@@ -19,7 +19,7 @@
 4. Connect to the stream with a client
 
 ## Video
-[![IMAGE ALT TEXT](https://yld.moe/raw/CrU.png)](https://drive.google.com/file/d/1BElcWOi4bPMGhvmtrWqdAZ5P-9I80xB4/view?usp=sharing)
+[![Demo video](https://yld.moe/raw/r5O.png)](https://drive.google.com/file/d/1BElcWOi4bPMGhvmtrWqdAZ5P-9I80xB4/view?usp=sharing)
 
 ## Architecture
 <h1 align="center"><img src="https://yld.moe/raw/d7h.png" alt="Architecture diagram" width="80%"></h1>
